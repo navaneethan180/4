@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simple Chat UI</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f0f2f5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.chat-box{
+    width:360px;
+    height:500px;
+    background:#fff;
+    display:flex;
+    flex-direction:column;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+.chat-header{
+    padding:15px;
+    background:#1877f2;
+    color:white;
+    text-align:center;
+    font-weight:bold;
+}
+.chat-body{
+    flex:1;
+    padding:10px;
+    overflow-y:auto;
+}
+.message{
+    max-width:70%;
+    padding:10px;
+    margin:8px 0;
+    border-radius:10px;
+    font-size:14px;
+}
+.sent{
+    background:#1877f2;
+    color:white;
+    margin-left:auto;
+}
+.received{
+    background:#e4e6eb;
+    color:#000;
+}
+.chat-input{
+    display:flex;
+    border-top:1px solid #ddd;
+}
+.chat-input input{
+    flex:1;
+    padding:10px;
+    border:none;
+    outline:none;
+}
+.chat-input button{
+    padding:10px 15px;
+    background:#1877f2;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="chat-box">
+    <div class="chat-header">Chat</div>
+
+    <div class="chat-body">
+        <div class="message received">Hi!</div>
+        <div class="message sent">Hello 👋</div>
+        <div class="message received">How are you?</div>
+        <div class="message sent">I'm good 😊</div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" placeholder="Type a message">
+        <button>Send</button>
+    </div>
+</div>
+
+</body>
+</html>
